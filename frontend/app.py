@@ -9,7 +9,6 @@ API_URL = "http://localhost:8000"
 st.set_page_config(page_title="Language Translation Tool", page_icon="🌐", layout="centered")
 
 st.title("🌐 Language Translation Tool")
-st.caption("Task 1 — Portfolio Project | FastAPI + deep-translator + Streamlit")
 
 
 # --------------------------------------------------------------------------- #
